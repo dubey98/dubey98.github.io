@@ -33,7 +33,7 @@ function BlogCard({ blog }) {
                   key={index}
                   className="px-3 py-1 rounded-full border border-custom-green text-sm font-medium text-primary transition duration-300 hover:border-transparent hover:bg-custom-green hover:text-custom-black"
                 >
-                  Tailwindcss
+                  {tag.displayValue}
                 </span>
               );
             })}

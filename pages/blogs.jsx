@@ -11,7 +11,7 @@ function blogs({ blogs }) {
         <title>Shiv Dubey - Blogs</title>
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="theme-color" content="#211E27" />
-        <meta name="description" content="Programming blogs by Shiv Dubey" />s
+        <meta name="description" content="Programming blogs by Shiv Dubey" />
       </Head>
 
       <main className="lg:ml-36 pt-10 text-custom-green min-h-screen container m-auto">
@@ -34,7 +34,7 @@ function blogs({ blogs }) {
               <p className=" lg:mx-auto lg:w-6/12">
                 Hi there! Thank you for checking out my website
                 <br />
-                I@apos;m working on some blogs that i will soon publish here.
+                I&apos;m working on some blogs that I will soon publish here.
               </p>
             </div>
 
