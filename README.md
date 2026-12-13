@@ -1,34 +1,33 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Shiv Dubey — Portfolio
 
-## Getting Started
+A Next.js Pages Router portfolio built with React and Tailwind CSS. Blog posts are rendered from Markdown with YAML frontmatter.
 
-First, run the development server:
+## Run locally
+
+Use Node.js 24 LTS (`nvm use` if you use nvm), then:
 
 ```bash
+npm ci
 npm run dev
-# or
-yarn dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000. The development command is `dev`.
 
-You can start editing the page by modifying `pages/index.js`. The page auto-updates as you edit the file.
+## Checks and production
 
-[API routes](https://nextjs.org/docs/api-routes/introduction) can be accessed on [http://localhost:3000/api/hello](http://localhost:3000/api/hello). This endpoint can be edited in `pages/api/hello.js`.
+```bash
+npm run lint
+npm run build
+npm start
+```
 
-The `pages/api` directory is mapped to `/api/*`. Files in this directory are treated as [API routes](https://nextjs.org/docs/api-routes/introduction) instead of React pages.
+For a static deployment (including the Firebase hosting configuration), run `npm run export`. This builds the site into `out/`; it does not publish it.
 
-## Learn More
+## Content
 
-To learn more about Next.js, take a look at the following resources:
+- Homepage projects: `pages/index.jsx`
+- Portfolio sections: `components/`
+- Blog posts: `_blogs/*.md` (the `_blogs_test/` directory contains unpublished examples)
+- Theme: `tailwind.config.js` and `styles/globals.css`
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+The contact form uses an external Heroku service. Running the frontend locally does not start that backend.

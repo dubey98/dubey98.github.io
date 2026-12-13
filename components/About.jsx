@@ -1,14 +1,6 @@
-import { useState, useEffect } from "react";
 import TechTools from "./TechTools";
 
 function About() {
-  const [smallScreen, setSmallScreen] = useState(false);
-  useEffect(() => {
-    if (window.screen.height < 800) {
-      setSmallScreen(true);
-    }
-  }, []);
-
   return (
     <div className="bg-custom-black h-full pl-6 p-2">
       <div className="flex items-center h-full sm:w-3/4 md:ml-auto">
@@ -17,11 +9,7 @@ function About() {
           <div className="text-5xl uppercase font-semibold">About Me</div>
           <div className="max-w-4xl flex flex-col flex-grow justify-center">
             <div
-              className={
-                smallScreen
-                  ? "italic font-serif space-y-1 text-sm pt-2"
-                  : "italic font-serif space-y-2 pt-6"
-              }
+              className="italic font-serif space-y-2 pt-6 [@media(max-height:799px)]:space-y-1 [@media(max-height:799px)]:text-sm [@media(max-height:799px)]:pt-2"
             >
               <p className="">
                 I am a professional web developer from india currently working
