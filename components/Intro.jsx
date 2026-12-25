@@ -1,36 +1,36 @@
 import Image from "next/image";
-import { myLoader } from "../helpers/nextHelpers";
 
-function Intro() {
+export default function Intro() {
   return (
-    <div
-      className="flex-grow flex flex-row bg-[#211E27] bg-contain bg-no-repeat bg-center sm:px-12"
-      // style={{ backgroundImage: `url(${developer})` }}
-    >
-      <div className="flex-1 flex flex-col justify-center">
-        <div className="h-fit pl-10 sm:pl-4 text-custom-green font-semibold text-3xl sm:text-4xl uppercase max-w-4xl pr-2">
-          <span className="text-6xl text-custom-gray">HI!!</span>
-          <br />
-          I&apos;m SHIV DUBEY
-          <br />
-          Passionate
-          <span className="hover:text-custom-gray"> Full Stack developer,</span>
-          keen on developing
-          <span className="hover:text-custom-gray"> scalable</span> and
-          <div className="hover:text-custom-gray">maintainable</div> systems.
+    <section className="hero content-width" id="intro" aria-labelledby="intro-title">
+      <div className="hero-copy">
+        <p className="eyebrow"><span className="eyebrow-line" /> Full stack developer</p>
+        <h1 id="intro-title">
+          Hi, I&apos;m Shiv.<br />
+          <em>I build for the web.</em>
+        </h1>
+        <p className="hero-description">
+          I design and develop scalable, maintainable web applications with a focus on the details that make them feel good to use.
+        </p>
+        <div className="hero-actions">
+          <a className="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
+          <a className="text-link" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
         </div>
       </div>
-      <div className="w-1/2 hidden md:block relative">
-        <Image
-          src="/developer.webp"
-          fill
-          alt="developer working beside a lamp"
-          className="absolute object-contain"
-          priority
-        />
+      <div className="hero-art">
+        <div className="hero-art-frame">
+          <Image
+            src="/developer.webp"
+            fill
+            alt="Illustration of a developer working at a desk"
+            className="hero-image"
+            sizes="(max-width: 800px) 100vw, 48vw"
+            priority
+          />
+        </div>
+        <span className="art-caption">Curious by nature. Intentional by design.</span>
       </div>
-    </div>
+      <a className="scroll-cue" href="#projects">Scroll to explore <span aria-hidden="true">↓</span></a>
+    </section>
   );
 }
-
-export default Intro;

@@ -1,65 +1,29 @@
-import React, { useState } from "react";
-import Image from "next/image";
-import SocialLinks from "./SocialLinks";
 import ContactForm from "./ContactForm";
 
-function Contact() {
-  const [showingContactForm, setShowingContactForm] = useState(false);
+const socialLinks = [
+  { label: "GitHub", href: "https://github.com/dubey98" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/shiv-dubey/" },
+  { label: "Twitter", href: "https://twitter.com/realshivdubey" },
+];
 
-  const handleWriteButtonClick = () => {
-    setShowingContactForm(true);
-  };
-
+export default function Contact() {
   return (
-    <div className="h-full w-full">
-      <div className="flex pl-6 p-2 items-center h-full">
-        <div className="hidden md:block w-1/4">
-          <div className="max-w-xs">
-            <SocialLinks />
-          </div>
-        </div>
-        <div className="w-full md:w-3/4 flex h-full items-center ">
-          <div className="border border-l-custom-green h-5/6"></div>
-          <div className="px-2 m-2 mr-auto w-full md:w-3/4">
-            <div
-              className={
-                "max-w-xs md:hidden " + (showingContactForm ? "hidden" : "")
-              }
-            >
-              <SocialLinks />
-            </div>
-            <div className="hidden md:block">
-              <ContactForm setShowingContactForm={setShowingContactForm} />
-            </div>
-            <div className="md:hidden">
-              {showingContactForm ? (
-                <ContactForm setShowingContactForm={setShowingContactForm} />
-              ) : (
-                <div className="max-w-xs p-2">
-                  <div
-                    onClick={handleWriteButtonClick}
-                    className="flex border border-custom-green rounded-lg cursor-pointer"
-                  >
-                    <div className="h-16 w-16 flex items-center justify-center">
-                      <Image
-                        src="/write.png"
-                        alt="Write a mail"
-                        height={50}
-                        width={50}
-                      />
-                    </div>
-                    <div className="text-custom-green text-sm flex items-center">
-                      Write to me
-                    </div>
-                  </div>
-                </div>
-              )}
+    <section className="section contact-section" id="contact" aria-labelledby="contact-title">
+      <div className="content-width">
+        <p className="eyebrow">03 / Get in touch</p>
+        <div className="contact-grid">
+          <div className="contact-copy">
+            <h2 id="contact-title">Let&apos;s make something <em>great.</em></h2>
+            <p>Have a project, an idea, or just want to say hello? Send a note and let&apos;s talk.</p>
+            <a className="contact-email" href="mailto:shivdubey.dev@gmail.com">shivdubey.dev@gmail.com <span aria-hidden="true">↗</span></a>
+            <div className="social-links" aria-label="Social profiles">
+              {socialLinks.map(({ label, href }) => <a key={label} href={href} target="_blank" rel="noreferrer">{label} <span aria-hidden="true">↗</span></a>)}
             </div>
           </div>
+          <ContactForm />
         </div>
+        <footer className="site-footer"><span>© {new Date().getFullYear()} Shiv Dubey</span><a href="#intro">Back to top ↑</a></footer>
       </div>
-    </div>
+    </section>
   );
 }
-
-export default Contact;
