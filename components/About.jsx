@@ -17,16 +17,16 @@ export default function About() {
           </a>
         </div>
         <div className="about-content">
-          <p className="about-lead">I&apos;m a web developer from India who enjoys turning complex problems into clear, useful experiences.</p>
-          <p>I have worked with CarDekho, designing and developing web applications and the infrastructure that supports them.</p>
-          <p>I enjoy trying new ideas and building with React, Firebase, and Node.js. If you have a project in mind, I&apos;d love to hear about it.</p>
+          <p className="about-lead">I&apos;m a software engineer from India who enjoys turning complex problems into clear, reliable systems.</p>
+          <p>At Porter, I work on services for logistics. Earlier, I built financing journeys at rupyy, part of CarDekho Group, and web applications at Nagarro.</p>
+          <p>I enjoy trying new ideas and connecting product needs with maintainable code. If you have a project in mind, I&apos;d love to hear about it.</p>
           <div className="skills-block">
             <h3>Languages</h3>
-            <TechTools toolsArray={["js", "c++", "c#", "sql"]} />
+            <TechTools toolsArray={["Kotlin", "Java", "js", "c#", "sql"]} />
           </div>
           <div className="skills-block">
             <h3>Technologies</h3>
-            <TechTools toolsArray={["react", "nodejs", "firebase", ".net", "sqlserver", "mongodb", "tailwind"]} />
+            <TechTools toolsArray={["Kafka", "Kubernetes", "GCP", "react", "nodejs", "MySQL", ".net"]} />
           </div>
         </div>
       </div>
