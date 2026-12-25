@@ -18,7 +18,9 @@ export default function Intro() {
         </div>
       </div>
       <div className="hero-art">
+        <div className="hero-art-offset" aria-hidden="true" />
         <div className="hero-art-frame">
+          <span className="hero-art-label" aria-hidden="true"><span /> Fig. 01 / The workspace</span>
           <Image
             src="/developer.webp"
             fill
@@ -27,6 +29,7 @@ export default function Intro() {
             sizes="(max-width: 800px) 100vw, 48vw"
             priority
           />
+          <span className="hero-art-mark" aria-hidden="true">S / D</span>
         </div>
         <span className="art-caption">Curious by nature. Intentional by design.</span>
       </div>
