@@ -31,9 +31,9 @@ const experience = [
 const expertise = [
   {
     number: "01",
-    title: "Backend systems",
+    title: "System design",
     description:
-      "Microservices and distributed systems built for performance, reliability, and clear ownership.",
+      "I connect service boundaries and data flows to build reliable, scalable systems.",
   },
   {
     number: "02",
@@ -45,7 +45,7 @@ const expertise = [
     number: "03",
     title: "Product engineering",
     description:
-      "End-to-end delivery across fintech workflows, web interfaces, data, and stakeholder needs.",
+      "I connect business needs with technical decisions across fintech workflows, interfaces, and data.",
   },
 ];
 
@@ -58,7 +58,7 @@ export default function Work() {
             <p className="eyebrow">01 / Work</p>
             <h2 id="work-title">Experience that <em>builds.</em></h2>
           </div>
-          <p>Backend systems, product journeys, and practical engineering across logistics and fintech.</p>
+          <p>From product goals to service design and delivery, my work spans logistics and fintech.</p>
         </div>
 
         <div className="work-heading-row">

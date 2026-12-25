@@ -60,6 +60,7 @@ h1 em, h2 em { color: var(--sage); font-family: Georgia, 'Times New Roman', seri
 .hero-image { object-fit: contain; object-position: center bottom; padding: 2.5rem .75rem .6rem; filter: brightness(1.12) saturate(1.08); }
 .hero-art-label { position: absolute; z-index: 3; top: 1.35rem; left: 1.4rem; display: flex; align-items: center; gap: .6rem; color: var(--sage-light); font-size: .64rem; font-weight: 700; letter-spacing: .17em; text-transform: uppercase; }
 .hero-art-label span { width: 6px; height: 6px; border: 1px solid var(--sage); transform: rotate(45deg); }
+.hero-system-map { position: absolute; z-index: 3; top: .9rem; right: 1.2rem; width: 88px; height: 44px; color: var(--sage); opacity: .7; }
 .hero-art-mark { position: absolute; z-index: 3; right: 1.4rem; bottom: 1.2rem; padding-left: .7rem; border-left: 1px solid var(--sage); color: var(--sage); font-family: Georgia, 'Times New Roman', serif; font-size: .9rem; font-style: italic; letter-spacing: .08em; }
 .art-caption { position: absolute; bottom: -1.9rem; right: 1rem; color: var(--muted); font-family: Georgia, 'Times New Roman', serif; font-size: .9rem; font-style: italic; }
 .scroll-cue { position: absolute; bottom: 3rem; left: 0; display: inline-flex; align-items: center; gap: 1.5rem; color: var(--muted); font-size: .7rem; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; }
@@ -160,6 +161,7 @@ h1 em, h2 em { color: var(--sage); font-family: Georgia, 'Times New Roman', seri
   .hero-art-offset { inset: 1rem 0 0 1rem; }
   .hero-image { padding: 2.4rem .3rem .4rem; }
   .hero-art-label { top: .9rem; left: 1rem; font-size: .55rem; }
+  .hero-system-map { display: none; }
   .hero-art-mark { right: 1rem; bottom: .8rem; font-size: .7rem; }
   .art-caption { font-size: .76rem; }
   .section-heading { display: block; }
