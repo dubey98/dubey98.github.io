@@ -1,76 +1,41 @@
 import Head from "next/head";
-import BlogCard from "./../components/blogs/BlogCard";
-import { getAllBlogs } from "../lib/api";
 import Link from "next/link";
-import { FaArrowLeft } from "react-icons/fa";
+import Navbar from "../components/Navbar";
+import BlogCard from "../components/blogs/BlogCard";
+import { getAllBlogs } from "../lib/api";
 
-function blogs({ blogs }) {
+export default function Blogs({ blogs }) {
   return (
-    <div className="bg-custom-black">
+    <div className="site-shell">
       <Head>
-        <title>Shiv Dubey - Blogs</title>
+        <title>Writing | Shiv Dubey</title>
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="theme-color" content="#211E27" />
         <meta name="description" content="Programming blogs by Shiv Dubey" />
       </Head>
-
-      <main className="lg:ml-36 pt-10 text-custom-green min-h-screen container m-auto">
-        <nav className="p-2 text-xl">
-          <div className=" cursor-pointer">
-            <Link href={"/"} passHref>
-              <span className="flex items-center">
-                <FaArrowLeft className="pr-1" />
-                <span className="ml-2">Back to Homepage</span>
-              </span>
-            </Link>
+      <a className="skip-link" href="#main">Skip to content</a>
+      <Navbar />
+      <main className="journal content-width" id="main">
+        <p className="eyebrow">Notes / Writing</p>
+        <h1>Ideas in <em>progress.</em></h1>
+        <p className="journal-intro">Thoughts on building for the web, learning new tools, and making things better.</p>
+        {blogs.length > 0 ? (
+          <div className="blog-grid">{blogs.map((blog) => <BlogCard key={blog.id} blog={blog} />)}</div>
+        ) : (
+          <div className="journal-empty">
+            <span className="journal-empty-mark" aria-hidden="true">✳</span>
+            <h2>Something is on the way.</h2>
+            <p>I&apos;m working on articles to share here soon. In the meantime, explore my projects.</p>
+            <Link className="text-link" href="/#projects">Explore my work ↗</Link>
           </div>
-        </nav>
-        <div className="py-12">
-          <div className="px-6  md:px-12 xl:px-6">
-            <div className="mb-12 space-y-2 text-center">
-              <h2 className="text-3xl font-bold md:text-4xl">
-                Sharing is Caring
-              </h2>
-              <p className=" lg:mx-auto lg:w-6/12">
-                Hi there! Thank you for checking out my website
-                <br />
-                I&apos;m working on some blogs that I will soon publish here.
-              </p>
-            </div>
-
-            {blogs.length > 0 ? (
-              blogs.map((blog) => {
-                return <BlogCard key={blog.id} blog={blog} />;
-              })
-            ) : (
-              <ComingSoon />
-            )}
-          </div>
-        </div>
+        )}
       </main>
+      <footer className="content-width site-footer journal-footer"><span>© {new Date().getFullYear()} Shiv Dubey</span><Link href="/">Back to home ↑</Link></footer>
     </div>
   );
 }
-
-const ComingSoon = () => {
-  return (
-    <div className="w-full border border-dashed border-custom-green h-72 rounded-xl flex justify-center items-center">
-      <span className="uppercase text-xl italic">Coming Soon...</span>
-    </div>
-  );
-};
 
 export async function getStaticProps() {
   const blogs = await getAllBlogs();
-
-  const data = {
-    blogs: [
-      ...blogs.map((blog) => {
-        return blog.data;
-      }),
-    ],
-  };
-  return { props: { blogs: data.blogs } };
+  return { props: { blogs: blogs.map((blog) => blog.data) } };
 }
-
-export default blogs;

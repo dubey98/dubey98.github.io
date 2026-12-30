@@ -1,74 +1,35 @@
 import TechTools from "./TechTools";
 
-function About() {
+export default function About() {
   return (
-    <div className="bg-custom-black h-full pl-6 p-2">
-      <div className="flex items-center h-full sm:w-3/4 md:ml-auto">
-        <div className="border border-l-custom-green h-5/6"></div>
-        <div className="text-custom-green px-2 m-2 flex flex-col max-w-2xl">
-          <div className="text-5xl uppercase font-semibold">About Me</div>
-          <div className="max-w-4xl flex flex-col flex-grow justify-center">
-            <div
-              className="italic font-serif space-y-2 pt-6 [@media(max-height:799px)]:space-y-1 [@media(max-height:799px)]:text-sm [@media(max-height:799px)]:pt-2"
-            >
-              <p className="">
-                I am a professional web developer from india currently working
-                with Cardekho. I have worked on designing and developing web
-                application and building robust infrastructure to support them.
-              </p>
-              <p className="hidden sm:block">
-                I love solving real world problems with technology, implementing
-                innovative design and trying new things. I am currently working
-                with react, firebase and nodejs to build some interesting apps.
-              </p>
-              <p className="">
-                if you are looking to launch a website or have any interesting
-                ideas (or if want you to grab a coffee anytime), be sure to hit
-                me up.
-              </p>
-            </div>
-            <div className="pt-0 md:pt-12">
-              <div className="p-2 pl-0">
-                <div className="">
-                  Languages :
-                  <TechTools
-                    toolsArray={["js", "c++", "c#", "sql"]}
-                    containerCls="text-md"
-                  />
-                </div>
-                <div className="">
-                  Technologies :
-                  <TechTools
-                    toolsArray={[
-                      "react",
-                      "nodejs",
-                      "firebase",
-                      ".net",
-                      "sqlserver",
-                      "mongodb",
-                      "tailwind",
-                    ]}
-                    containerCls="text-md"
-                  />
-                </div>
-              </div>
-            </div>
+    <section className="section about-section" id="about" aria-labelledby="about-title">
+      <div className="content-width about-grid">
+        <div>
+          <p className="eyebrow">02 / About me</p>
+          <h2 id="about-title">A little about <em>the person</em> behind the code.</h2>
+          <a
+            className="text-link resume-link"
+            href="https://drive.google.com/file/d/1GvIWVj5ikdPM9hTE5GlTMJKhfjuE_FEN/view?usp=sharing"
+            target="_blank"
+            rel="noreferrer"
+          >
+            View my résumé <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+        <div className="about-content">
+          <p className="about-lead">I&apos;m a software engineer from India who enjoys turning complex problems into useful software people can rely on.</p>
+          <p>At Porter, I work on services for logistics. Earlier, I built financing journeys at rupyy, part of CarDekho Group, and web applications at Nagarro.</p>
+          <p>I enjoy trying new ideas and seeing how services, data, and interfaces fit together. I care about clear, maintainable code. If you have a project in mind, I&apos;d love to hear about it.</p>
+          <div className="skills-block">
+            <h3>Languages</h3>
+            <TechTools toolsArray={["Kotlin", "Java", "js", "c#", "sql"]} />
           </div>
-          <div className="w-fit py-2 sm:py-6" id="resume">
-            <button className="border-2 px-4 py-2 rounded-md uppercase">
-              <a
-                href="https://drive.google.com/file/d/1GvIWVj5ikdPM9hTE5GlTMJKhfjuE_FEN/view?usp=sharing"
-                target={"_blank"}
-                rel="noreferrer"
-              >
-                Download Resume
-              </a>
-            </button>
+          <div className="skills-block">
+            <h3>Technologies</h3>
+            <TechTools toolsArray={["Kafka", "Kubernetes", "GCP", "react", "nodejs", "MySQL", ".net"]} />
           </div>
         </div>
       </div>
-    </div>
+    </section>
   );
 }
-
-export default About;
