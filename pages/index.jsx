@@ -14,7 +14,7 @@ export default function Home() {
         <meta name="theme-color" content="#211E27" />
         <meta
           name="description"
-          content="Portfolio of Shiv Dubey, a software engineer focused on scalable systems and product engineering"
+          content="Portfolio of Shiv Dubey, a software engineer building backend services and product experiences"
         />
         <meta
           name="keywords"

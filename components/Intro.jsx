@@ -4,13 +4,13 @@ export default function Intro() {
   return (
     <section className="hero content-width" id="intro" aria-labelledby="intro-title">
       <div className="hero-copy">
-        <p className="eyebrow"><span className="eyebrow-line" /> Software engineer / systems thinker</p>
+        <p className="eyebrow"><span className="eyebrow-line" /> Backend-focused software engineer</p>
         <h1 id="intro-title">
           Hi, I&apos;m Shiv.<br />
-          <em>I think in systems.</em>
+          <em>I build for the web.</em>
         </h1>
         <p className="hero-description">
-          I connect product goals, service design, and delivery to make complex systems reliable and easier to evolve.
+          I build backend services and product journeys, with an eye on how each part fits and grows.
         </p>
         <div className="hero-actions">
           <a className="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
@@ -20,7 +20,7 @@ export default function Intro() {
       <div className="hero-art">
         <div className="hero-art-offset" aria-hidden="true" />
         <div className="hero-art-frame">
-          <span className="hero-art-label" aria-hidden="true"><span /> Fig. 01 / System view</span>
+          <span className="hero-art-label" aria-hidden="true"><span /> Fig. 01 / The workspace</span>
           <svg className="hero-system-map" viewBox="0 0 88 44" fill="none" aria-hidden="true">
             <path d="M7 35h25L50 9h31" stroke="currentColor" strokeWidth="1" />
             <circle cx="7" cy="35" r="3" fill="#211e27" stroke="currentColor" />
